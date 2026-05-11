@@ -1,0 +1,86 @@
+name: Bug Report
+description: Report a bug or error in a Lumera product
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please complete all required fields so we can investigate quickly.
+
+  - type: input
+    id: os_version
+    attributes:
+      label: Operating System (with version)
+      description: Example: Windows 11 23H2, macOS 14.5, etc.
+      placeholder: Enter your OS and version
+    validations:
+      required: true
+
+  - type: input
+    id: studio_version
+    attributes:
+      label: Roblox Studio Version
+      description: Provide the exact Roblox Studio version/build if available.
+      placeholder: Enter Roblox Studio version
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: recurring_issue
+    attributes:
+      label: Recurring Confirmation
+      description: You must confirm this issue is recurring.
+      options:
+        - label: This issue is recurring and reproducible.
+          required: true
+
+  - type: input
+    id: product_name
+    attributes:
+      label: Product
+      description: Which Lumera product is affected?
+      placeholder: Enter product name
+    validations:
+      required: true
+
+  - type: dropdown
+    id: obtainment_method
+    attributes:
+      label: How was the product obtained?
+      options:
+        - Purchased through Roblox
+        - Free model / toolbox
+        - Direct asset link
+        - Gift / transfer
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: issue_description
+    attributes:
+      label: Issue Description
+      description: Describe what happened, what you expected, and steps to reproduce.
+      placeholder: Include reproduction steps, expected result, and actual result.
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots / GIFs / Videos
+      description: Attach links or drag-and-drop media that shows the issue.
+      placeholder: Add media links or uploaded files here.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: multi_tested
+    attributes:
+      label: Multi-tested
+      description: Confirm you tested in a fresh setup or blank game.
+      options:
+        - label: I tested this issue in a fresh setup or blank game and it still occurs.
+          required: true
