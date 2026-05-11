@@ -13,3 +13,7 @@ Please use the **Bug Report** issue template. It requires key environment and re
 - Whether the issue is recurring
 - Whether the issue is multi-tested in a fresh setup/blank game
 - Clear issue details plus any screenshots, GIFs, or videos
+
+## Alternative Methods
+
+You can also publish issues to this page using the Lumera Bugswatters bot in our Discord, which is arguably easier.
