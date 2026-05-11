@@ -36,6 +36,15 @@ body:
         - label: This issue is recurring and reproducible.
           required: true
 
+  - type: checkboxes
+    id: urgency
+    attributes:
+      label: Urgency
+      description: Mark this only if the issue is breaking and needs urgent attention.
+      options:
+        - label: This is a breaking issue and requires an urgent fix.
+          required: false
+
   - type: input
     id: product_name
     attributes:
